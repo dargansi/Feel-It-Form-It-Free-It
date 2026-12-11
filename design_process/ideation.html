@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ideation | Design Process | Feel It-Form It-Free It!</title>
+<meta name="claude:search" content="Ideation page within the Design Process section of the Feel It, Form It, Free It! exhibit. Shows three colored cards for the team members' perspectives, then explains the starting point of embodiment, performance and catharsis, a guiding question, experience mapping, and prototyping.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Inline+Display:wght@900&family=Londrina+Solid:wght@900&family=Mulish:wght@600;700;800&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002581;--ink:#002c45;--pink:#e0027a;--orange:#ec411b;--aqua:#e7fafa;--bg:#fff;--u:calc(100vw / 1920);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font-family:"Mulish","Avenir",sans-serif}
+a{text-decoration:none}
+main{--u:calc(100vw / 2743);max-width:calc(2300 * var(--u));margin:0 auto}
+.nav{height:calc(146 * var(--u));background:var(--aqua);display:flex;align-items:center;justify-content:space-between;padding:0 calc(60 * var(--u)) 0 calc(56 * var(--u));font:700 calc(30 * var(--u))/1 "Noto Serif","Kefa",Georgia,serif}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:calc(54 * var(--u))}
+.nav .logo{color:var(--navy)}
+.nav li:nth-child(1) a{color:var(--navy)}.nav li:nth-child(2) a{color:var(--pink)}.nav li:nth-child(3) a{color:var(--ink)}.nav li:nth-child(4) a{color:var(--orange)}
+main{padding:calc(110 * var(--u)) calc(63 * var(--u)) calc(120 * var(--u))}
+h1{margin:0;display:flex;justify-content:center;align-items:baseline;gap:calc(55 * var(--u));font-weight:400;white-space:nowrap}
+h1 span{display:block}
+.our{font:700 calc(170 * var(--u))/calc(215 * var(--u)) "Noto Serif","Kefa",Georgia,serif;color:var(--bg);-webkit-text-stroke:calc(9 * var(--u)) var(--pink);paint-order:stroke fill}
+.design{font:900 calc(180 * var(--u))/calc(215 * var(--u)) "Big Shoulders Inline Display",Impact,sans-serif;color:var(--ink);text-transform:uppercase}
+.process{font:900 calc(180 * var(--u))/calc(215 * var(--u)) "Londrina Solid",Impact,sans-serif;color:var(--orange);text-transform:uppercase}
+.steps{display:flex;justify-content:center;gap:calc(119 * var(--u));margin:calc(70 * var(--u)) 0 calc(80 * var(--u));padding:0;list-style:none}
+.steps a{color:var(--navy);font:800 calc(40 * var(--u))/1 "Mulish","Avenir",sans-serif;transition:color .25s ease}
+.steps a:hover,.steps a:focus-visible{color:var(--pink)}
+@media (max-width:900px){
+ :root{--u:calc(100vw / 760)}
+ main{--u:calc(100vw / 1086);max-width:none}
+ .nav{height:auto;flex-direction:column;gap:14px;padding:16px;font-size:18px}
+ .nav ul{gap:16px;flex-wrap:wrap;justify-content:center}
+ main{padding:calc(50 * var(--u)) calc(30 * var(--u)) calc(80 * var(--u))}
+ h1{flex-wrap:wrap;white-space:normal;gap:0 calc(30 * var(--u));line-height:1}
+ .our,.design,.process{font-size:calc(110 * var(--u))}
+ .steps{flex-wrap:wrap;gap:calc(30 * var(--u)) calc(50 * var(--u))}.steps a{font-size:calc(34 * var(--u))}
+  }
+
+.steps a.on{color:#6fc5cc}
+.topic{padding:0 calc(25 * var(--u))}
+.topic h2{margin:0 0 calc(18 * var(--u));font:800 calc(42 * var(--u))/1.2 "Mulish","Avenir",sans-serif}
+.topic p{margin:0;font:800 calc(32 * var(--u))/2.5 "Mulish","Avenir",sans-serif;color:var(--ink)}
+.topic p.gap{margin-top:calc(60 * var(--u))}
+.topic .src{color:var(--pink);overflow-wrap:anywhere}
+.topic .src a{color:inherit;text-decoration:underline;text-underline-offset:.15em}
+.topic .src a:hover{opacity:.7}
+.rule{border:0;height:calc(3 * var(--u));margin:calc(60 * var(--u)) 0}
+.t1 h2{color:var(--pink)}.t2 h2{color:var(--navy)}.t3 h2{color:var(--orange)}
+.r1{background:var(--orange)}.r2{background:var(--navy)}
+
+.ideation{padding:0}
+.intro{padding-left:calc(27 * var(--u))}
+.intro h2{margin:0 0 calc(10 * var(--u));color:var(--navy);font:800 calc(44 * var(--u))/1.2 "Mulish","Avenir",sans-serif}
+.intro p{margin:0;color:var(--navy);font:700 calc(30 * var(--u))/2.4 "Mulish","Avenir",sans-serif}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(45 * var(--u));margin:calc(40 * var(--u)) 0 calc(50 * var(--u))}
+.card{border:calc(3 * var(--u)) solid;border-radius:calc(60 * var(--u));padding:calc(40 * var(--u)) calc(44 * var(--u)) calc(44 * var(--u));transition:transform .25s ease}
+.card:hover{transform:translateY(calc(-12 * var(--u)))}
+.card h3{margin:0 0 calc(10 * var(--u));font:800 calc(38 * var(--u))/1.2 "Mulish","Avenir",sans-serif}
+.card p{margin:0;font:600 calc(28 * var(--u))/2.1 "Mulish","Avenir",sans-serif}
+.card b{font-weight:800}
+.c1{border-color:var(--pink);color:var(--pink)}.c2{border-color:var(--ink);color:var(--ink)}.c3{border-color:var(--orange);color:var(--orange)}
+.body p{margin:0 0 calc(50 * var(--u));font:700 calc(30 * var(--u))/1.65 "Mulish","Avenir",sans-serif}
+.body h2{margin:calc(70 * var(--u)) 0 calc(40 * var(--u));font:800 calc(42 * var(--u))/1.2 "Mulish","Avenir",sans-serif}
+.body h4{margin:0 0 calc(40 * var(--u));font:800 calc(28 * var(--u))/1.4 "Mulish","Avenir",sans-serif}
+.body .big{font-size:calc(44 * var(--u));line-height:1.25;font-weight:800;margin:calc(30 * var(--u)) 0 calc(70 * var(--u))}
+.body .tight{margin-top:calc(50 * var(--u))}
+.k1{color:var(--pink)}.k2{color:var(--navy)}.k3{color:var(--orange)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+@media (max-width:900px){.cards{grid-template-columns:1fr}.card p{font-size:calc(34 * var(--u))}.body p{font-size:calc(34 * var(--u))}}
+.nav li:nth-child(3) a{opacity:.4}
+
+</style>
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="../home.html">Feel It-Form It-Free It!</a>
+    <nav><ul>
+      <li><a href="../home.html">Home</a></li>
+      <li><a href="../experience.html">Experience</a></li>
+      <li><a href="../designprocess.html">Design Process</a></li>
+      <li><a href="../team.html">Team</a></li>
+    </ul></nav>
+  </header>
+<main id="top">
+  <h1><span class="our">Our</span><span class="design">Design</span><span class="process">Process</span></h1>
+  <ul class="steps">
+    <li><a href="research.html">Research</a></li>
+    <li><a class="on" href="">Ideation</a></li>
+    <li><a href="creation.html">Creation</a></li>
+    <li><a href="visitorexperience.html">Visitor Experience</a></li>
+    <li><a href="iteration.html">Iteration</a></li>
+  </ul>
+
+  <div class="intro">
+    <h2>Different Perspectives + Shared Exploration</h2>
+    <p>Our early ideas show that we were circling around the idea of body-syntonic learning and the connection between mind, body, and emotion. We each brought our own entry point and perspective to this exploration:</p>
+  </div>
+
+  <div class="cards">
+    <article class="card c1"><h3>Simran:</h3><p><b>Grief &amp; Art:</b> Explored the relationship between grief, emotional processing, and the role of artistic expression in making internal experiences tangible.</p></article>
+    <article class="card c2"><h3>George:</h3><p><b>Language &amp; Metaphor:</b> Introduced ideas around language and metaphors as ways to explore a flexible mind and communicate experiences that may be difficult to articulate.</p></article>
+    <article class="card c3"><h3>Amber &amp; Kateryn:</h3><p><b>Theatrical Performance:</b> Brought perspectives rooted in theater, performance, roleplay, and using the body as a medium for expression.</p></article>
+  </div>
+
+  <div class="body">
+    <p>At the beginning, we had a wealth of ideas which constituted a body of related topics, but without any unified “powerful idea”.</p>
+    <p>A significant part of the initial design process involved clarifying our vision and agreeing on a unifying concept: the embodied dimensionality of emotion.</p>
+    <p>Seymour Papert introduced the concept of body-syntonic learning, which encourages use of the physical body, movement, and spatial sense in order to better understand and solve problems.</p>
+    <p>What would it look like if we applied these same concepts to understanding our own emotions?</p>
+    <p>Normally, the experience of emotion, especially negative emotion, is dealt with either in a reactive, knee-jerk expression, suppression, or rationalization. What if we were conscious of our emotions by way of our bodies, and gave each emotion its due, one at a time? From each our own personal perspectives, we agreed upon the worthiness of this endeavor, and set out to find a way to share it.</p>
+    <p>We explored how embodied action, sensory experiences, and performance could help people engage with their internal worlds in ways that words alone cannot. What began as an exploration of theatrical performance, catharsis, and the five senses gradually evolved into a more focused question: What if we could give people a space to feel, shape, and physically express what is happening within them?</p>
+
+    <section class="k1">
+      <h2>01. Our Starting Point: The Body as a Way of Knowing</h2>
+      <p>Before ideating individual activities, we explored three interconnected ideas that shaped our understanding of how people experience, process, and express the world: embodiment, performance, and catharsis.</p>
+      <h4>Embodiment: Thinking Through the Body</h4>
+      <p>We began with the idea that thinking is not exclusively cognitive; it is also physical and sensory. Knowledge develops through doing, sensing, moving, and interacting with the world. Rather than viewing the body as simply a receiver of information, we considered it an active participant in how we learn, interpret, and make meaning.</p>
+      <h4>Performance: Making the Internal External</h4>
+      <p>We explored performance as a way to investigate experiences that may be difficult to communicate through language alone. Through voice, movement, gestures, props, costumes, and roleplay, abstract thoughts and emotions can take on tangible forms. Performance also creates opportunities to experiment with different perspectives, identities, and ways of expressing the self.</p>
+      <h4>Catharsis: Exploring Expression and Release</h4>
+      <p>Inspired by Aristotle’s discussion of catharsis in Poetics, we considered the potential relationship between expression and emotional release. What happens when an internal experience is brought into the physical world? Could acting out, creating, or giving shape to an emotion change our relationship with it?</p>
+      <h2 style="margin-bottom:0">OUR GUIDING QUESTION:</h2>
+      <p class="big">What can we understand about ourselves through doing, feeling, and expressing that we cannot understand through thinking alone?</p>
+    </section>
+
+    <section class="k2">
+      <h2>02. Experience Mapping: From Internal Experience to Physical Expression</h2>
+      <p>To translate our research into an exhibit, we mapped the visitor journey around three interconnected phases: recognizing an emotion, giving it physical form, and deciding what to do with it.</p>
+      <p>FEEL IT - Identify: Visitors locate an emotion within their bodies and use a life-size figure to map its physical location and sensory qualities. The figure also becomes an evolving visual record of the emotions visitors bring into the space.</p>
+      <p>FORM IT - Externalize: At a clay station, visitors use their hands to shape a physical representation of their chosen emotion, allowing the material and process to guide them rather than planning an outcome in advance.</p>
+      <p>FREE IT - Transform: Visitors engage with their creation using their senses and bodies, deciding whether to transform it, carry it forward, or let it go.</p>
+      <p>We wanted to create an experience that moved beyond describing emotions to physically engaging with them. By making an internal experience tangible, visitors could explore new ways of understanding and relating to it.</p>
+    </section>
+
+    <section class="k3">
+      <h2>03. Prototyping: Turning Ideas into an Experience</h2>
+      <p>Moving from concept to implementation meant balancing our creative vision with practical constraints. We identified the essential elements of the experience, considered where we could simplify or adapt our ideas, and drew on our individual interests and strengths to guide the work.</p>
+      <p>We divided responsibilities across several areas, including designing and sewing the life-size figure, developing tactile textures for the body map, creating visitor-facing visual prompts, and staging the exhibit space.</p>
+      <p>Although responsibilities were distributed, the process remained highly collaborative. We continually shared prototypes, tested ideas against our original goals, and considered how different visitors might interpret and interact with our materials. Having multiple perspectives allowed us to challenge our assumptions, reassess design decisions, and find more effective ways to bring the experience to life.</p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
