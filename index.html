@@ -31,7 +31,7 @@ body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font-famil
 .hero h1{margin:0;font-weight:400}
 .hero h1 span{display:block}
 .feel{font:700 calc(180 * var(--u))/calc(215 * var(--u)) "Noto Serif","Kefa",Georgia,serif;color:var(--bg);-webkit-text-stroke:calc(10 * var(--u)) var(--pink);paint-order:stroke fill;letter-spacing:calc(2 * var(--u))}
-.hero h1 .formrow{display:flex;flex-wrap:nowrap;align-items:baseline;gap:calc(78 * var(--u));margin-top:calc(20 * var(--u))}
+.hero h1 .formrow{display:flex;flex-wrap:nowrap;align-items:baseline;gap:calc(200 * var(--u));margin-top:calc(20 * var(--u))}
 .form{font:900 calc(205 * var(--u))/calc(215 * var(--u)) "Big Shoulders Inline Display","Phosphate",Impact,sans-serif;color:var(--ink);text-transform:uppercase;letter-spacing:calc(2 * var(--u))}
 .hero h1 .tagline{display:block;margin:0;font:800 calc(40 * var(--u))/1.2 "Mulish","Avenir",sans-serif;color:var(--ink)}
 .free{margin-top:calc(25 * var(--u));font:900 calc(190 * var(--u))/calc(200 * var(--u)) "Londrina Solid","Herculanum",Impact,sans-serif;color:var(--orange);text-transform:uppercase;letter-spacing:calc(6 * var(--u))}
@@ -53,7 +53,7 @@ body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font-famil
 .form{animation-delay:1.1s}
 .free{animation-delay:2s}
 @keyframes showNow{from{opacity:0}to{opacity:1}}
-.hero h1 .tagline{animation:showNow .001s linear 3.5s both}
+.hero h1 .tagline{animation:showNow 1.2s ease-out 3.5s both}
 @media (prefers-reduced-motion:reduce){.hero h1 .tagline{animation:none}}
 @media (prefers-reduced-motion:reduce){.feel,.form,.free{animation:none}}
 @media (max-width:900px){
